@@ -1,0 +1,1216 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%lld PTS · %lld PF": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld PTS · %lld PF"
+          }
+        }
+      }
+    },
+    "2 halves": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前後半（2ピリオド）"
+          }
+        }
+      }
+    },
+    "2-point shot made": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2Pシュート成功"
+          }
+        }
+      }
+    },
+    "2-point shot missed": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2Pシュート失敗"
+          }
+        }
+      }
+    },
+    "3-point shot made": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3Pシュート成功"
+          }
+        }
+      }
+    },
+    "3-point shot missed": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3Pシュート失敗"
+          }
+        }
+      }
+    },
+    "4 quarters": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4クォーター"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "追加"
+          }
+        }
+      }
+    },
+    "Add Player": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選手を追加"
+          }
+        }
+      }
+    },
+    "Add Team": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チームを追加"
+          }
+        }
+      }
+    },
+    "Add teams with rosters in the Teams tab to track player stats, or start a quick game with names only.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選手スタッツを記録するには「チーム」タブでロスター付きチームを追加してください。チーム名だけのクイックゲームも開始できます。"
+          }
+        }
+      }
+    },
+    "Advanced stats: shooting splits, steals, blocks, +/-, minutes": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "詳細スタッツ：シュート成功率、スティール、ブロック、＋/−、出場時間"
+          }
+        }
+      }
+    },
+    "Assist": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アシスト"
+          }
+        }
+      }
+    },
+    "Away": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アウェイ"
+          }
+        }
+      }
+    },
+    "Away team": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アウェイチーム"
+          }
+        }
+      }
+    },
+    "Block": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロック"
+          }
+        }
+      }
+    },
+    "Box Score": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ボックススコア"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセル"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        }
+      }
+    },
+    "D-Reb": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dリバウンド"
+          }
+        }
+      }
+    },
+    "Discard Game": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試合を破棄"
+          }
+        }
+      }
+    },
+    "Discard this game? Recorded stats will be deleted.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この試合を破棄しますか？記録したスタッツは削除されます。"
+          }
+        }
+      }
+    },
+    "Everything in Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proの全機能"
+          }
+        }
+      }
+    },
+    "Everything is saved on this device after every tap, so a crash or a dead battery does not lose the game. No account, no server, works fully offline in the gym.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タップのたびに端末内へ保存されるので、クラッシュや電池切れでも試合データは消えません。アカウントもサーバも不要で、体育館でも完全オフラインで使えます。"
+          }
+        }
+      }
+    },
+    "Export box scores as CSV files": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ボックススコアをCSVファイルで書き出し"
+          }
+        }
+      }
+    },
+    "Finish Game": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試合を終了"
+          }
+        }
+      }
+    },
+    "Finish and share": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終了と共有"
+          }
+        }
+      }
+    },
+    "Finish this game?": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この試合を終了しますか？"
+          }
+        }
+      }
+    },
+    "Finished games and their box scores will appear here.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終了した試合とボックススコアがここに表示されます。"
+          }
+        }
+      }
+    },
+    "Fix mistakes": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "間違いの修正"
+          }
+        }
+      }
+    },
+    "Foul": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファール"
+          }
+        }
+      }
+    },
+    "Game": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試合"
+          }
+        }
+      }
+    },
+    "Good to know": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "知っておくと便利"
+          }
+        }
+      }
+    },
+    "Half": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ハーフ"
+          }
+        }
+      }
+    },
+    "Help": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ヘルプ"
+          }
+        }
+      }
+    },
+    "History": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "履歴"
+          }
+        }
+      }
+    },
+    "Home": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホーム"
+          }
+        }
+      }
+    },
+    "Home team": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホームチーム"
+          }
+        }
+      }
+    },
+    "HoopMate Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HoopMate Pro"
+          }
+        }
+      }
+    },
+    "How to score a game": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試合の記録方法"
+          }
+        }
+      }
+    },
+    "In the Game tab, pick the two teams, the number of periods and minutes per period, then tap Start Game.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「試合」タブで2チームとピリオド数・1ピリオドの分数を選び、「試合開始」をタップします。"
+          }
+        }
+      }
+    },
+    "In the Teams tab, add each team and its roster (name and jersey number). The first five players start on court.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「チーム」タブで各チームとロスター（名前と背番号）を追加します。先頭5人が先発としてコートに入ります。"
+          }
+        }
+      }
+    },
+    "Keep unlimited game history (free plan: 5 games)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試合履歴を無制限に保存（無料版は5試合まで）"
+          }
+        }
+      }
+    },
+    "Minutes per period": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1ピリオドの分数"
+          }
+        }
+      }
+    },
+    "Miss 2": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2P失敗"
+          }
+        }
+      }
+    },
+    "Miss 3": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3P失敗"
+          }
+        }
+      }
+    },
+    "Miss FT": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FT失敗"
+          }
+        }
+      }
+    },
+    "New Team": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しいチーム"
+          }
+        }
+      }
+    },
+    "Next Period": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次のピリオド"
+          }
+        }
+      }
+    },
+    "No finished games yet": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終了した試合はまだありません"
+          }
+        }
+      }
+    },
+    "No plays recorded yet.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだプレイが記録されていません。"
+          }
+        }
+      }
+    },
+    "No roster for this team — stats are recorded as team totals. Add players in the Teams tab for player stats.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このチームにはロスターがないため、チーム合計として記録されます。選手スタッツには「チーム」タブで選手を追加してください。"
+          }
+        }
+      }
+    },
+    "No roster recorded for this team.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このチームのロスターは記録されていません。"
+          }
+        }
+      }
+    },
+    "No teams yet. Add a team and its roster to track player stats during games.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チームがまだありません。チームとロスターを追加すると試合中に選手スタッツを記録できます。"
+          }
+        }
+      }
+    },
+    "No.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背番号"
+          }
+        }
+      }
+    },
+    "Number of periods": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ピリオド数"
+          }
+        }
+      }
+    },
+    "O-Reb": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oリバウンド"
+          }
+        }
+      }
+    },
+    "OT": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "延長"
+          }
+        }
+      }
+    },
+    "One-time purchase. No subscription, ever.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "買い切りです。サブスクリプションではありません。"
+          }
+        }
+      }
+    },
+    "Overtime": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "延長戦"
+          }
+        }
+      }
+    },
+    "Periods": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ピリオド"
+          }
+        }
+      }
+    },
+    "Pick the team, tap a player, then tap the action (+2, D-Reb, Assist, Foul...). With no player selected, the stat is recorded for the team. Tap a selected player again to deselect.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チームを選び、選手をタップしてからアクション（+2、Dリバウンド、アシスト、ファール等）をタップします。選手未選択の場合はチームの記録になります。選択中の選手をもう一度タップすると解除できます。"
+          }
+        }
+      }
+    },
+    "Play-by-play": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プレイ記録"
+          }
+        }
+      }
+    },
+    "Player": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選手"
+          }
+        }
+      }
+    },
+    "Player name": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選手名"
+          }
+        }
+      }
+    },
+    "Players": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選手数"
+          }
+        }
+      }
+    },
+    "Prev Period": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前のピリオド"
+          }
+        }
+      }
+    },
+    "Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        }
+      }
+    },
+    "Pro is unlocked. Thank you!": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proはアンロック済みです。ありがとうございます！"
+          }
+        }
+      }
+    },
+    "Quarter": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クォーター"
+          }
+        }
+      }
+    },
+    "Recent plays": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直近のプレイ"
+          }
+        }
+      }
+    },
+    "Record plays": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プレイを記録"
+          }
+        }
+      }
+    },
+    "Recording for": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "記録対象："
+          }
+        }
+      }
+    },
+    "Recording for the team (tap a player to select)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チームとして記録中（選手をタップで選択）"
+          }
+        }
+      }
+    },
+    "Restore Purchase": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "購入を復元"
+          }
+        }
+      }
+    },
+    "Roster": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ロスター"
+          }
+        }
+      }
+    },
+    "Run the clock": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "時計を動かす"
+          }
+        }
+      }
+    },
+    "Save unlimited teams (free plan: 2)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チームを無制限に保存（無料版は2チームまで）"
+          }
+        }
+      }
+    },
+    "Scoring a game stays free forever — every stat can be recorded without paying. Pro adds storage and deeper statistics.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試合の記録はずっと無料です。全スタッツを支払いなしで記録できます。Proは保存容量と詳細統計を追加します。"
+          }
+        }
+      }
+    },
+    "Scoring is free forever. Pro adds unlimited teams and history, advanced stats, and CSV export — one-time purchase, no subscription.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "記録は永久に無料です。Proはチーム・履歴の無制限保存、詳細スタッツ、CSV書き出しを追加します。買い切りでサブスクではありません。"
+          }
+        }
+      }
+    },
+    "See HoopMate Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HoopMate Proを見る"
+          }
+        }
+      }
+    },
+    "Select a player and tap Sub In / Sub Out. On-court players collect playing time and +/-; bench players are dimmed.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選手を選んで「交代イン／アウト」をタップします。コート上の選手には出場時間と＋/−が加算され、ベンチの選手は薄く表示されます。"
+          }
+        }
+      }
+    },
+    "Set up teams": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チームを準備"
+          }
+        }
+      }
+    },
+    "Share": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共有"
+          }
+        }
+      }
+    },
+    "Share Box Score (Text)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ボックススコアを共有（テキスト）"
+          }
+        }
+      }
+    },
+    "Share CSV File": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CSVファイルを共有"
+          }
+        }
+      }
+    },
+    "Share CSV File (Pro)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CSVファイルを共有（Pro）"
+          }
+        }
+      }
+    },
+    "Start Clock": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "時計開始"
+          }
+        }
+      }
+    },
+    "Start Game": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試合開始"
+          }
+        }
+      }
+    },
+    "Start the game": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試合を開始"
+          }
+        }
+      }
+    },
+    "Steal": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スティール"
+          }
+        }
+      }
+    },
+    "Stop Clock": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "時計停止"
+          }
+        }
+      }
+    },
+    "Sub In": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交代イン"
+          }
+        }
+      }
+    },
+    "Sub Out": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "交代アウト"
+          }
+        }
+      }
+    },
+    "Substitutions": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選手交代"
+          }
+        }
+      }
+    },
+    "Tap Finish Game. The box score is saved in History, where you can share it as text (mail, messages) or, with Pro, as a CSV file.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「試合を終了」をタップするとボックススコアが履歴に保存されます。履歴からテキスト（メールやメッセージ）で共有でき、ProではCSVファイルでも共有できます。"
+          }
+        }
+      }
+    },
+    "Tap Start Clock / Stop Clock any time — the clock works on its own, you never need to enter a play first. Fix the time with the -1:00 / -0:10 / +0:10 / +1:00 buttons; no long press needed.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「時計開始／時計停止」はプレイ入力なしでいつでも操作できます。時間の修正は -1:00 / -0:10 / +0:10 / +1:00 ボタンで、長押しは不要です。"
+          }
+        }
+      }
+    },
+    "Tap Undo to remove the last play, or open Play-by-play (list icon) and swipe to delete any single play. Scores and stats always recalculate from the play list.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「取り消し」で直前のプレイを削除できます。プレイ記録（リストアイコン）からスワイプで任意のプレイも削除できます。得点とスタッツは常にプレイ一覧から再計算されます。"
+          }
+        }
+      }
+    },
+    "Team": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チーム"
+          }
+        }
+      }
+    },
+    "Team fouls": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チームファール"
+          }
+        }
+      }
+    },
+    "Team fouls shown on the scoreboard are for the current period. A player on 4 or more fouls is highlighted in red on their chip.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スコアボードのチームファールは現在のピリオド分です。ファール4回以上の選手はチップが赤く表示されます。"
+          }
+        }
+      }
+    },
+    "Team name": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チーム名"
+          }
+        }
+      }
+    },
+    "Teams": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チーム"
+          }
+        }
+      }
+    },
+    "The Pro product is not available yet.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro商品はまだ利用できません。"
+          }
+        }
+      }
+    },
+    "The first five players start on court. You can change who is on court during the game with Sub In / Sub Out.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先頭5人が先発としてコートに入ります。試合中は「交代イン／アウト」で出場選手を変更できます。"
+          }
+        }
+      }
+    },
+    "Timeout": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タイムアウト"
+          }
+        }
+      }
+    },
+    "Timeouts": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タイムアウト数"
+          }
+        }
+      }
+    },
+    "Turnover": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターンオーバー"
+          }
+        }
+      }
+    },
+    "Undo": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取り消し"
+          }
+        }
+      }
+    },
+    "Unlock Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proをアンロック"
+          }
+        }
+      }
+    },
+    "Unlock advanced stats and CSV export with Pro": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proで詳細スタッツとCSV書き出しをアンロック"
+          }
+        }
+      }
+    },
+    "assist": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アシスト"
+          }
+        }
+      }
+    },
+    "block": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブロック"
+          }
+        }
+      }
+    },
+    "defensive rebound": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディフェンスリバウンド"
+          }
+        }
+      }
+    },
+    "foul": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファール"
+          }
+        }
+      }
+    },
+    "free throw made": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フリースロー成功"
+          }
+        }
+      }
+    },
+    "free throw missed": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フリースロー失敗"
+          }
+        }
+      }
+    },
+    "offensive rebound": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフェンスリバウンド"
+          }
+        }
+      }
+    },
+    "steal": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スティール"
+          }
+        }
+      }
+    },
+    "timeout": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タイムアウト"
+          }
+        }
+      }
+    },
+    "turnover": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターンオーバー"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
